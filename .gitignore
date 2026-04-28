@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.svelte-kit/
+build/
+.output/
+
+# Deploy platform artifacts
+.vercel/
+.netlify/
+.wrangler/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors
+.idea/
+*.suo
+*.sw?
